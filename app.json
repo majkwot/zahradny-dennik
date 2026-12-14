@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Záhradný denník",
+    "slug": "zahradny-dennik",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "zahradnydennik",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F6F4EC"
+    },
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
