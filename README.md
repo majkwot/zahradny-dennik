@@ -2,6 +2,8 @@
 
 A small Slovak-language Expo app for keeping a shared, on-device record of houseplants and gardens. Add plants, track watering, and leave notes about their progress. Requirements and architecture are documented in [SPEC.md](SPEC.md) and [DESIGN.md](DESIGN.md).
 
+**Author:** Michal Liptak
+
 ## Features
 
 - Create gardens and add plants with a name, species, location, and watering interval.
